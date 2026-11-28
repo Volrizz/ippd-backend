@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "nome": "Máquina 1 (GPU)",
+    "host": "192.168.0.21",
+    "nucleos": 16,
+    "status": "ocupado",
+    "taskId": 1,
+    "criadoEm": "2026-11-28T01:33:03.813Z",
+    "atualizadoEm": "2026-11-28T01:33:03.909Z"
+  }
+]

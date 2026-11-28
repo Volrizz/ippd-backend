@@ -1,0 +1,26 @@
+# compilado
+/dist
+/build
+/coverage
+
+# dependências
+/node_modules
+
+# logs
+*.log
+npm-debug.log*
+
+# arquivos temporários
+data/*.tmp
+scripts/snapshot.json
+
+# IDE / SO
+.idea/
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# variáveis de ambiente
+.env
+.env.*
